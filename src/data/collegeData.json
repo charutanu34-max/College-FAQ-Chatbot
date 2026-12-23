@@ -1,0 +1,524 @@
+{
+  "college": {
+    "name": "Alderbrook College",
+    "fullName": "Alderbrook Engineering College & Sciences",
+    "founded": "2000",
+    "academicYear": "2026–2027",
+    "accreditation": "NAAC A++ Accredited Autonomous Institution",
+    "location": "Alderbrook Road, Rushikonda, Visakhapatnam, Andhra Pradesh 530045",
+    "campusSize": "48 Acres",
+    "studentCount": "5,000+",
+    "facultyCount": "285",
+    "placementRate": "94.6%",
+    "averagePackage": "₹5 lakhs",
+    "hours": "Monday–Saturday, 08:00–20:00",
+    "phone": "6754328972",
+    "admissionsPhone": "+91 (891) 255-0192",
+    "email": "info@alderbrookcollege.edu",
+    "admissionsEmail": "admissions@alderbrookcollege.edu",
+    "examEmail": "exams@alderbrookcollege.edu",
+    "financeEmail": "accounts@alderbrookcollege.edu",
+    "website": "https://alderbrookcollege.edu"
+  },
+  "courses": [
+    {
+      "id": "cs-bs",
+      "code": "BS-CS",
+      "title": "Computer Science & Engineering",
+      "level": "Undergraduate",
+      "department": "Computing",
+      "duration": "4 Years (8 Semesters)",
+      "credits": 128,
+      "intake": 180,
+      "annualTuition": 100000,
+      "eligibility": "High school diploma with Mathematics and Physics (minimum 65% aggregate) and qualifying entrance score.",
+      "overview": "Core foundations in algorithms, systems programming, distributed computing, databases, cybersecurity, and applied machine learning.",
+      "highlights": [
+        "Data Structures, Algorithms & Operating Systems",
+        "Distributed Systems & Cloud Infrastructure",
+        "Machine Learning & Applied AI Studio",
+        "Senior Capstone Industry Project (Semester 8)"
+      ],
+      "careers": ["Software Engineer", "Systems Architect", "Data Engineer", "ML Engineer"]
+    },
+    {
+      "id": "ai-bs",
+      "code": "BS-AI",
+      "title": "Artificial Intelligence & Data Science",
+      "level": "Undergraduate",
+      "department": "Computing",
+      "duration": "4 Years (8 Semesters)",
+      "credits": 128,
+      "intake": 120,
+      "annualTuition": 15400,
+      "eligibility": "High school diploma with Mathematics and Computer Science or Physics (minimum 65% aggregate).",
+      "overview": "Interdisciplinary program combining statistical modeling, deep learning, natural language processing, computer vision, and data ethics.",
+      "highlights": [
+        "Probability, Linear Algebra & Statistical Inference",
+        "Deep Learning & Neural Architectures",
+        "Natural Language Processing & Computer Vision",
+        "Responsible AI Policy & Evaluation Lab"
+      ],
+      "careers": ["AI Engineer", "Data Scientist", "Research Analyst", "Applied ML Specialist"]
+    },
+    {
+      "id": "ee-bs",
+      "code": "BS-EE",
+      "title": "Electrical & Electronics Engineering",
+      "level": "Undergraduate",
+      "department": "Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "credits": 130,
+      "intake": 90,
+      "annualTuition": 13900,
+      "eligibility": "High school diploma with Mathematics, Physics, and Chemistry (minimum 60% aggregate).",
+      "overview": "Hands-on training in circuit design, embedded hardware, power systems, renewable microgrids, signal processing, and VLSI design.",
+      "highlights": [
+        "Analog & Digital Circuit Design",
+        "Embedded Microcontrollers & IoT Prototyping",
+        "Renewable Energy & Smart Grid Engineering",
+        "Signal Processing & VLSI Verification"
+      ],
+      "careers": ["Hardware Engineer", "Embedded Systems Engineer", "Power Systems Analyst", "VLSI Designer"]
+    },
+    {
+      "id": "me-bs",
+      "code": "BS-ME",
+      "title": "Mechanical & Robotics Engineering",
+      "level": "Undergraduate",
+      "department": "Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "credits": 132,
+      "intake": 90,
+      "annualTuition": 13900,
+      "eligibility": "High school diploma with Mathematics and Physics (minimum 60% aggregate).",
+      "overview": "Blends classical mechanics, thermodynamics, and CAD/CAM manufacturing with modern mechatronics and autonomous robotics.",
+      "highlights": [
+        "Solid Mechanics, Thermodynamics & Fluid Dynamics",
+        "CAD/CAM & Additive Manufacturing Workshop",
+        "Kinematics & Autonomous Robotics Control",
+        "Sustainable Mobility Capstone Lab"
+      ],
+      "careers": ["Mechanical Design Engineer", "Robotics Engineer", "Manufacturing Specialist", "Automation Lead"]
+    },
+    {
+      "id": "ce-bs",
+      "code": "BS-CE",
+      "title": "Civil & Sustainable Infrastructure",
+      "level": "Undergraduate",
+      "department": "Engineering",
+      "duration": "4 Years (8 Semesters)",
+      "credits": 130,
+      "intake": 60,
+      "annualTuition": 13200,
+      "eligibility": "High school diploma with Mathematics and Physics (minimum 60% aggregate).",
+      "overview": "Prepares engineers for resilient structural design, transportation planning, hydrology, and low-carbon urban construction.",
+      "highlights": [
+        "Structural Analysis & Earthquake Engineering",
+        "Geotechnical Engineering & Field Surveying",
+        "Water Resources & Environmental Systems",
+        "BIM & Sustainable Construction Materials"
+      ],
+      "careers": ["Structural Engineer", "Urban Planner", "Construction Project Manager", "Environmental Consultant"]
+    },
+    {
+      "id": "bba-ug",
+      "code": "BBA-AN",
+      "title": "Business Administration & Analytics",
+      "level": "Undergraduate",
+      "department": "Management",
+      "duration": "3 Years (6 Semesters)",
+      "credits": 96,
+      "intake": 120,
+      "annualTuition": 11600,
+      "eligibility": "High school diploma in any stream (minimum 55% aggregate) and personal interview.",
+      "overview": "Combines core management disciplines—finance, operations, strategy, and marketing—with practical quantitative business analytics.",
+      "highlights": [
+        "Financial Accounting & Corporate Finance",
+        "Business Analytics, SQL & Forecasting",
+        "Product Strategy & Digital Marketing",
+        "6-Week Corporate Summer Internship"
+      ],
+      "careers": ["Business Analyst", "Operations Associate", "Product Coordinator", "Financial Analyst"]
+    },
+    {
+      "id": "cs-ms",
+      "code": "MS-CS",
+      "title": "M.S. in Computer Science & Systems",
+      "level": "Postgraduate",
+      "department": "Computing",
+      "duration": "2 Years (4 Semesters)",
+      "credits": 60,
+      "intake": 45,
+      "annualTuition": 17200,
+      "eligibility": "Bachelor's degree in CS, IT, or related engineering discipline with minimum 3.0 GPA (or 65%).",
+      "overview": "Research-oriented graduate degree focused on scalable systems, advanced AI research, formal verification, and thesis publication.",
+      "highlights": [
+        "Advanced Algorithms & Distributed Consensus",
+        "Foundation Models & Systems Efficiency",
+        "Teaching & Research Assistantship Stipends",
+        "Peer-Reviewed Graduate Thesis Track"
+      ],
+      "careers": ["Staff Software Engineer", "Research Scientist", "Principal Cloud Architect", "Ph.D. Pathway"]
+    },
+    {
+      "id": "mba-pg",
+      "code": "MBA-TM",
+      "title": "MBA in Technology Management",
+      "level": "Postgraduate",
+      "department": "Management",
+      "duration": "2 Years (4 Semesters)",
+      "credits": 64,
+      "intake": 60,
+      "annualTuition": 18500,
+      "eligibility": "Bachelor's degree in any discipline (minimum 60%), GMAT/GRE/CAT or Alderbrook Aptitude Test, plus interview.",
+      "overview": "Designed for emerging leaders bridging engineering execution, product economics, venture finance, and organizational strategy.",
+      "highlights": [
+        "Technology Strategy & Product Economics",
+        "Venture Capital, Valuation & Risk Management",
+        "Executive Leadership & Operations Case Studio",
+        "Global Industry Immersion Seminar"
+      ],
+      "careers": ["Product Manager", "Strategy Consultant", "Operations Director", "Startup Founder"]
+    },
+    {
+      "id": "ux-dip",
+      "code": "DIP-UX",
+      "title": "Diploma in Product & Interaction Design",
+      "level": "Diploma",
+      "department": "Design",
+      "duration": "1 Year (2 Semesters)",
+      "credits": 32,
+      "intake": 40,
+      "annualTuition": 8900,
+      "eligibility": "High school diploma or undergraduate degree in any discipline; portfolio review recommended.",
+      "overview": "Intensive studio diploma covering user research, typography, design systems, interactive prototyping, and accessibility testing.",
+      "highlights": [
+        "Human-Centered Research & Usability Testing",
+        "Visual Hierarchy, Typography & Grid Systems",
+        "Figma Design Systems & Interactive Prototyping",
+        "Frontend Handoff & Portfolio Critique"
+      ],
+      "careers": ["Product Designer", "UX Researcher", "Interaction Designer", "Design Systems Specialist"]
+    },
+    {
+      "id": "cloud-dip",
+      "code": "DIP-CLD",
+      "title": "Postgraduate Diploma in Cloud & Security",
+      "level": "Diploma",
+      "department": "Computing",
+      "duration": "1 Year (2 Semesters)",
+      "credits": 32,
+      "intake": 50,
+      "annualTuition": 9400,
+      "eligibility": "Bachelor's degree or final-year student with basic programming and networking knowledge.",
+      "overview": "Applied industry certificate preparing graduates for Kubernetes orchestration, cloud architecture, DevSecOps, and incident response.",
+      "highlights": [
+        "Linux Administration & Container Orchestration",
+        "Cloud Security Architecture & Zero-Trust IAM",
+        "CI/CD Automation & Observability Engineering",
+        "Live Red/Blue Team Security Lab"
+      ],
+      "careers": ["Cloud Engineer", "Site Reliability Engineer", "Security Analyst", "DevOps Specialist"]
+    }
+  ],
+  "admissions": {
+    "cycle": "Fall 2027 Intake",
+    "applicationFee": 100,
+    "status": "Applications Open — Round 1 Closes June 12, 2027",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Create Account & Submit Online Application",
+        "description": "Complete the digital application form with personal details, academic history, and up to two preferred programs. Pay the non-refundable ₹100 application fee.",
+        "timeline": "15–20 minutes"
+      },
+      {
+        "number": "02",
+        "title": "Upload Required Academic Documents",
+        "description": "Submit scanned copies of official transcripts, standardized test scores (or opt for the Alderbrook Entrance Test), government ID, and a statement of purpose for postgraduate tracks.",
+        "timeline": "Before deadline"
+      },
+      {
+        "number": "03",
+        "title": "Entrance Assessment & Merit Shortlisting",
+        "description": "Shortlisted candidates receive an invitation for the online Alderbrook Entrance Assessment (for non-exempt applicants) and department faculty review.",
+        "timeline": "7–10 business days"
+      },
+      {
+        "number": "04",
+        "title": "Faculty Interview & Scholarship Review",
+        "description": "Management, Design, and Postgraduate applicants attend a 20-minute video interview. All admitted candidates are automatically evaluated for merit scholarships.",
+        "timeline": "May – July 2026"
+      },
+      {
+        "number": "05",
+        "title": "Offer Acceptance & Fee Confirmation",
+        "description": "Confirm your seat by paying the $500 refundable enrollment deposit within 14 days of your offer letter, then complete hostel registration and course orientation.",
+        "timeline": "Within 14 days of offer"
+      }
+    ],
+    "importantDates": [
+      { "event": "Early Decision Application Deadline", "date": "June 12, 2027", "note": "Priority scholarship pool" },
+      { "event": "Regular Application Deadline (Round 2)", "date": "July 15, 2027", "note": "All UG & PG programs" },
+      { "event": "Alderbrook Entrance Test (AET)", "date": "July 22, 2027", "note": "Online proctored exam" },
+      { "event": "Final Merit & Admission Offers", "date": "August 1, 2027", "note": "Sent via portal & email" },
+      { "event": "Seat Confirmation & Document Verification", "date": "August 14, 2027", "note": "On campus or verified upload" },
+      { "event": "New Student Orientation Week", "date": "August 24, 2027", "note": "Mandatory for first-year batch" },
+      { "event": "Fall Semester Classes Begin", "date": "September 7, 2027", "note": "Academic Year 2027–28" }
+    ],
+    "documents": [
+      { "id": "doc-academic", "label": "Academic Records: (Class 10 and Class 12 marksheets and pass certificates)", "required": true },
+      { "id": "doc-id", "label": "Government-Issued Photo ID or Passport Copy", "required": true },
+      { "id": "doc-leaving", "label": "School Leaving Proofs: (Transfer Certificate & Study Certificate)", "required": true },
+      { "id": "doc-photo", "label": "Identity and Address Proofs: (such as Aadhaar, Voter ID)", "required": true },
+      { "id": "doc-category", "label": "Category and Scholarships: (SC/ST/OBC/EWS Certificates)", "required": false }
+    ]
+  },
+  "fees": {
+    "currency": "INR",
+    "paymentSchedule": "Payable semester-wise (50% in August, 50% in January). Zero-interest 4-installment monthly plan available via the Finance Office.",
+    "refundPolicy": "100% tuition refund (minus ₹100 processing fee) prior to Day 1 of classes; 75% refund within Week 1; 50% refund within Week 2; no refund after Week 3.",
+    "oneTimeFees": [
+      { "item": "Application Processing Fee", "amount": 100, "note": "Non-refundable, paid at application" },
+      { "item": "Enrollment & Caution Deposit", "amount": 500, "note": "Refundable upon graduation" },
+      { "item": "Student ID, Kit & LMS Access", "amount": 120, "note": "One-time onboarding fee" }
+    ],
+    "annualMandatoryFees": [
+      { "item": "Laboratory, Software & Library Fee", "amount": 650, "note": "Covers all cloud/CAD licenses & 24/7 digital journals" },
+      { "item": "Examination & Assessment Fee", "amount": 280, "note": "Two semesters (mid-term + end-term)" },
+      { "item": "Student Activities & Health Insurance", "amount": 420, "note": "Campus clinic, clubs, and annual athletic pass" }
+    ],
+    "housingOptions": [
+      { "id": "day", "label": "Day Scholar", "annualCost": 50000, "description": "Off-campus living with full access to campus libraries, study lounges, and commuter services." },
+      { "id": "shared", "label": "Shared Hostel (Room + Meals)", "annualCost": 80000, "description": "Furnished shared room, Wi-Fi, laundry, and 3 daily dining hall meals." },
+      { "id": "single", "label": "Single Hostel (Private Room + Meals)", "annualCost": 100000, "description": "Private study bedroom with attached bath, Wi-Fi, and full meal plan." }
+    ],
+    "transportAnnual": 850,
+    "scholarships": [
+      {
+        "id": "merit-gold",
+        "name": "Chancellor's Merit Scholarship",
+        "discountPct": 50,
+        "criteria": "Top 5% entrance rank or 92%+ high school / 3.85+ undergraduate GPA. Renewable annually with 3.5+ GPA."
+      },
+      {
+        "id": "merit-silver",
+        "name": "Academic Excellence Grant",
+        "discountPct": 25,
+        "criteria": "85%+ academic aggregate or top 15% entrance test score. Renewable annually with 3.2+ GPA."
+      },
+      {
+        "id": "need-aid",
+        "name": "Alderbrook Need-Based Tuition Grant",
+        "discountPct": 35,
+        "criteria": "Awarded based on verified household financial documentation submitted with the application."
+      },
+      {
+        "id": "none",
+        "label": "Standard Tuition (No Scholarship)",
+        "name": "No Scholarship Applied",
+        "discountPct": 0,
+        "criteria": "Standard published tuition rates apply."
+      }
+    ]
+  },
+  "exams": {
+    "currentTerm": "Spring 2026 / Fall 2026 Preview",
+    "gradingNote": "Alderbrook follows a 10-point CGPA scale combined with letter grades. Continuous internal assessment accounts for 40% (20% mid-semester exam + 20% labs/quizzes/assignments) and the end-semester exam accounts for 60%.",
+    "attendanceRule": "Minimum 75% attendance in every registered course is required to download the examination hall ticket. Medical waivers up to 10% require verified documentation filed at least 7 days prior to exams.",
+    "schedule": [
+      { "id": "ex-1", "date": "2026-10-12", "displayDate": "Oct 12, 2026", "time": "09:30 – 11:30", "type": "Mid-Semester", "subject": "CS201 · Data Structures & Algorithms", "venue": "Exam Hall A & B", "batch": "Sem 3 UG" },
+      { "id": "ex-2", "date": "2026-10-14", "displayDate": "Oct 14, 2026", "time": "09:30 – 11:30", "type": "Mid-Semester", "subject": "AI304 · Applied Machine Learning", "venue": "Birchwood Auditorium", "batch": "Sem 5 UG" },
+      { "id": "ex-3", "date": "2026-10-15", "displayDate": "Oct 15, 2026", "time": "14:00 – 16:00", "type": "Mid-Semester", "subject": "EE202 · Signals & Linear Systems", "venue": "Science Block 204", "batch": "Sem 3 UG" },
+      { "id": "ex-4", "date": "2026-10-16", "displayDate": "Oct 16, 2026", "time": "14:00 – 16:00", "type": "Mid-Semester", "subject": "BA105 · Corporate Accounting", "venue": "Management Hall 101", "batch": "Sem 1 BBA" },
+      { "id": "ex-5", "date": "2026-11-23", "displayDate": "Nov 23, 2026", "time": "09:00 – 12:00", "type": "Practical", "subject": "CS201L · Algorithms Coding Lab", "venue": "Innovation Lab 3 & 4", "batch": "Sem 3 UG" },
+      { "id": "ex-6", "date": "2026-11-25", "displayDate": "Nov 25, 2026", "time": "10:00 – 13:00", "type": "Practical", "subject": "ME310L · Robotics Kinematics Jury", "venue": "Mechatronics Bay", "batch": "Sem 5 UG" },
+      { "id": "ex-7", "date": "2026-11-27", "displayDate": "Nov 27, 2026", "time": "13:30 – 16:30", "type": "Practical", "subject": "UX102 · Interactive Portfolio Review", "venue": "Design Studio West", "batch": "Diploma UX" },
+      { "id": "ex-8", "date": "2026-12-07", "displayDate": "Dec 07, 2026", "time": "09:30 – 12:30", "type": "End-Semester", "subject": "CS201 · Data Structures & Algorithms", "venue": "Main Exam Complex", "batch": "Sem 3 UG" },
+      { "id": "ex-9", "date": "2026-12-09", "displayDate": "Dec 09, 2026", "time": "09:30 – 12:30", "type": "End-Semester", "subject": "AI304 · Applied Machine Learning", "venue": "Main Exam Complex", "batch": "Sem 5 UG" },
+      { "id": "ex-10", "date": "2026-12-11", "displayDate": "Dec 11, 2026", "time": "14:00 – 17:00", "type": "End-Semester", "subject": "CS502 · Distributed Systems (PG)", "venue": "Graduate Seminar Hall", "batch": "Sem 1 MS" },
+      { "id": "ex-11", "date": "2026-12-14", "displayDate": "Dec 14, 2026", "time": "09:30 – 12:30", "type": "End-Semester", "subject": "EE202 · Signals & Linear Systems", "venue": "Science Block Hall", "batch": "Sem 3 UG" }
+    ],
+    "gradingScale": [
+      { "grade": "O", "points": "10", "range": "90 – 100%", "meaning": "Outstanding" },
+      { "grade": "A+", "points": "9", "range": "80 – 89%", "meaning": "Excellent" },
+      { "grade": "A", "points": "8", "range": "70 – 79%", "meaning": "Very Good" },
+      { "grade": "B+", "points": "7", "range": "60 – 69%", "meaning": "Good" },
+      { "grade": "B", "points": "6", "range": "50 – 59%", "meaning": "Above Average" },
+      { "grade": "P", "points": "5", "range": "40 – 49%", "meaning": "Pass" },
+      { "grade": "F", "points": "0", "range": "Below 40%", "meaning": "Fail / Re-appear" }
+    ],
+    "rules": [
+      {
+        "title": "Hall Ticket & ID Verification",
+        "detail": "Students must carry a printed or digital examination hall ticket along with their valid Alderbrook Student ID card. Doors open 30 minutes prior and close 15 minutes after the exam starts."
+      },
+      {
+        "title": "Results & Transcript Release",
+        "detail": "Provisional semester results are published on the Student Portal within 15 working days of the final examination. Official stamped transcripts can be requested online."
+      },
+      {
+        "title": "Revaluation & Paper Viewing",
+        "detail": "Students may apply for answer-script review or revaluation within 7 calendar days of result publication for a $20 per-course fee (refunded if the score changes by more than 5%)."
+      },
+      {
+        "title": "Supplementary & Backlog Exams",
+        "detail": "Supplementary exams for failed or medically missed papers are conducted every January and June so students stay on schedule for graduation."
+      }
+    ]
+  },
+  "facilities": [
+    {
+      "id": "library",
+      "name": "Central Library & Archives",
+      "category": "Academic",
+      "hours": "07:30 – 22:00 (24/7 during exams)",
+      "capacity": "650 reading seats",
+      "imageKey": "library",
+      "description": "Four-story skylit library housing over 95,000 print volumes, IEEE/ACM digital research subscriptions, soundproof group study rooms, and a quiet graduate reading wing.",
+      "features": ["95,000+ books & journals", "18 private study pods", "RFID self-checkout"]
+    },
+    {
+      "id": "labs",
+      "name": "Computing & Innovation Labs",
+      "category": "Academic",
+      "hours": "08:00 – 21:00 daily",
+      "capacity": "420 workstations",
+      "imageKey": "lab",
+      "description": "Six specialized laboratories equipped with dual-monitor development benches, GPU compute clusters for AI research, robotics prototyping bays, and IoT testing rigs.",
+      "features": ["GPU cluster for ML research", "Robotics & PCB fab bay", "High-speed 10 Gbps LAN"]
+    },
+    {
+      "id": "hostel",
+      "name": "Student Residences",
+      "category": "Campus Life",
+      "hours": "24/7 secure keycard access",
+      "capacity": "1,400 residents",
+      "imageKey": "hostel",
+      "description": "Separate modern residence halls with single and twin furnished rooms, sunlit study lounges, high-speed Wi-Fi, laundry suites, and on-site resident advisors.",
+      "features": ["Single & twin rooms", "Common lounges & kitchens", "24/7 security & wardens"]
+    },
+    {
+      "id": "sports",
+      "name": "Athletic & Wellness Complex",
+      "category": "Recreation",
+      "hours": "06:00 – 21:30 daily",
+      "capacity": "Multi-sport indoor arena",
+      "imageKey": "sports",
+      "description": "Full hardwood basketball and badminton courts, strength and conditioning gym, outdoor football turf, running track, and certified student coaching staff.",
+      "features": ["Indoor hardwood arena", "Fitness & cardio gym", "Outdoor turf & tennis courts"]
+    },
+    {
+      "id": "auditorium",
+      "name": "TECH AUDITORIUM",
+      "category": "Events",
+      "hours": "Event-based & academic bookings",
+      "capacity": "820 tiered seats",
+      "imageKey": "auditorium",
+      "description": "Acoustically engineered lecture hall hosting visiting scholars, annual tech symposia, student hackathons, convocation ceremonies, and cultural showcases.",
+      "features": ["820 tiered seats", "Dual 4K projection", "Broadcast recording booth"]
+    },
+    {
+      "id": "dining",
+      "name": "Dining Commons & Café",
+      "category": "Campus Life",
+      "hours": "07:00 – 22:00 daily",
+      "capacity": "480 diners",
+      "imageKey": null,
+      "description": "Bright campus dining hall serving freshly prepared traditional Telugu dishes—including idli, pesarattu, dosa, upma, pulihora, Andhra pappu, sambar, rasam, curd rice with avakaya, mirchi bajji, bobbatlu, and filter coffee—prepared daily for students and staff.",
+      "features": ["Fresh daily meal plans", "Dietary accommodations", "Cashless student card pay"]
+    },
+    {
+      "id": "health",
+      "name": "Health & Counseling Center",
+      "category": "Support",
+      "hours": "08:30 – 19:00 (24/7 on-call nurse)",
+      "capacity": "Full outpatient clinic",
+      "imageKey": null,
+      "description": "Confidential primary care clinic staffed by licensed physicians, nurses, and student mental-health counselors offering walk-in appointments and wellness workshops.",
+      "features": ["General medical clinic", "Free student counseling", "Emergency ambulance tie-up"]
+    },
+    {
+      "id": "transport",
+      "name": "Library & Study Hub and Indoor & Outdoor Games",
+      "category": "Support",
+      "hours": "06:45 – 20:30 weekdays",
+      "capacity": "Indoor & Outdoor Games and Library",
+      "imageKey": null,
+      "description": "A modern library with quiet study spaces, digital resources, and academic support. Enjoy a variety of indoor games like chess, carrom, table tennis, and board games along with outdoor games such as basketball, volleyball, badminton, cricket, and more.",
+      "features": ["Study spaces", "Digital library", "Group study rooms", "Indoor games", "Outdoor games"]
+    }
+  ],
+  "contacts": [
+    { "office": "Admissions Office", "email": "admissions@alderbrookcollege.edu", "phone": "+91 (891) 255-0192", "location": "Admin Block, Ground Floor, Room 104", "hours": "Mon–Sat, 09:00–17:30" },
+    { "office": "Controller of Examinations", "email": "exams@alderbrookcollege.edu", "phone": "+91 (891) 255-0164", "location": "Academic Tower B, Floor 2", "hours": "Mon–Fri, 09:00–17:00" },
+    { "office": "Finance & Scholarships", "email": "accounts@alderbrookcollege.edu", "phone": "+91 (891) 255-0177", "location": "Admin Block, Room 212", "hours": "Mon–Fri, 09:30–16:30" },
+    { "office": "Career & Placement Cell", "email": "placements@alderbrookcollege.edu", "phone": "+91 (891) 255-0185", "location": "Innovation Wing, Floor 1", "hours": "Mon–Fri, 09:00–18:00" },
+    { "office": "Student Housing & Hostels", "email": "housing@alderbrookcollege.edu", "phone": "+91 (891) 255-0153", "location": "Maple Residence Office", "hours": "Mon–Sat, 08:30–18:00" },
+    { "office": "General Registrar Desk", "email": "info@alderbrookcollege.edu", "phone": "6754328972", "location": "Main Gate Reception", "hours": "Mon–Sat, 08:00–20:00" }
+  ],
+  "suggestedQuestions": [
+    "What courses are available at Alderbrook College?",
+    "What is the admission procedure for 2026-27?",
+    "What scholarships are available for students?",
+    "What are the hostel and transportation facilities?",
+    "What placement opportunities does the college provide?",
+    "When do end-semester exams start and what is the attendance rule?"
+  ],
+  "quickFaqs": [
+    {
+      "q": "When do applications close for the 2027–28 academic year?",
+      "a": "Regular Round 2 applications close on July 12, 2027. Early Decision closed June 10, 2027. The online Alderbrook Entrance Test is held August 1, 2027."
+    },
+    {
+      "q": "Are merit scholarships available automatically?",
+      "a": "Yes. Every admitted student is evaluated automatically. Chancellor's Merit covers 50% of tuition and Academic Excellence covers 25% of tuition."
+    },
+    {
+      "q": "What is the minimum attendance required for exams?",
+      "a": "Students need at least 75% attendance per course to receive their exam hall ticket. Verified medical waivers can cover up to an additional 10%."
+    },
+    {
+      "q": "Can I pay tuition in installments?",
+      "a": "Yes. Tuition is billed semester-wise (August and January), and the Finance Office also offers a zero-interest 4-installment monthly payment plan."
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "category": "Admissions",
+      "date": "July 12, 2027",
+      "title": "Round 2 Applications Closing Soon",
+      "summary": "Submit online applications, academic transcripts, and entrance test preferences for Fall 2026 undergraduate and postgraduate seats before 11:59 PM IST."
+    },
+    {
+      "id": "ann-2",
+      "category": "Exams",
+      "date": "October 22, 2027",
+      "title": "Mid-Semester Hall Tickets Released",
+      "summary": "Students meeting the 75% course attendance threshold can download verified mid-semester hall tickets from the portal starting October 5."
+    },
+    {
+      "id": "ann-3",
+      "category": "Events",
+      "date": "September 18, 2027",
+      "title": "Annual Engineering & AI Symposium at Visakhapatnam Campus",
+      "summary": "Join faculty keynote talks, student robotics demos, and industry recruitment panels at Birchwood Lecture Auditorium."
+    },
+    {
+      "id": "ann-4",
+      "category": "Admissions",
+      "date": "August 14, 2027",
+      "title": "Merit Scholarship Renewal & Hostel Allotment",
+      "summary": "Confirmed first-year scholars will receive automatic tuition waiver letters alongside room allotments for Maple & Oak Residence Halls."
+    },
+    {
+      "id": "ann-5",
+      "category": "Events",
+      "date": "Will be updated soon",
+      "title": "Fall Campus Recruitment & Career Fair",
+      "summary": "Over 65 hiring partners across software, core engineering, and analytics will conduct on-campus interviews in Innovation Wing."
+    }
+  ]
+}

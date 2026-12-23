@@ -1,0 +1,6 @@
+{
+  "name": "Alderbrook College",
+  "description": "Official campus portal and AI-powered FAQ advisor for Alderbrook College covering courses, admissions, fees, examinations, facilities, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
